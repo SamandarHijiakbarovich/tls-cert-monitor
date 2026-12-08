@@ -1,0 +1,7 @@
+[Unit]
+Description=TLS sertifikatlar muddatini tekshirish
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/tls-monitor
+ExecStart=%h/tls-monitor/tls_check.sh

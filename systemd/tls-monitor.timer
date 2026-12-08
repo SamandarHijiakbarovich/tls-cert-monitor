@@ -1,0 +1,9 @@
+[Unit]
+Description=TLS monitoringni har kuni 08:00 da ishga tushirish
+
+[Timer]
+OnCalendar=*-*-* 08:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target
