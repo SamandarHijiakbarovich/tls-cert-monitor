@@ -1,0 +1,8 @@
+logs/
+*.key
+*.csr
+*.srl
+certs/
+ca/
+targets.conf
+!examples/targets.conf
